@@ -9,6 +9,7 @@ import { onAuthStateChange } from './services/authService';
 
 // Import Components
 import Navbar from './components/Navbar';
+import AIChatbot from './components/AIChatbot';
 
 // Import Pages
 import Login from './pages/Login';
@@ -229,6 +230,9 @@ function App() {
             />
           </Routes>
         </main>
+
+        {/* AI Chatbot - shown only when user is logged in */}
+        {currentUser && <AIChatbot />}
       </div>
     </Router>
   );
